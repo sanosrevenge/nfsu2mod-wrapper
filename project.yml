@@ -5,7 +5,7 @@ targets:
   NFSU2Mod:
     type: application
     platform: iOS
-    deploymentTarget: "17.0"
+    deploymentTarget: "16.0"
     sources:
       - ContentView.swift
     info:
@@ -16,3 +16,6 @@ targets:
         CODE_SIGN_IDENTITY: ""
         CODE_SIGNING_REQUIRED: "NO"
         PRODUCT_BUNDLE_IDENTIFIER: com.local.nfsu2mod
+        TARGETED_DEVICE_FAMILY: "1"
+        INFOPLIST_KEY_UIRequiresFullScreen: YES
+        INFOPLIST_KEY_UIStatusBarHidden: YES
