@@ -12,6 +12,14 @@ targets:
       - ContentView.swift
     info:
       path: Info.plist
+      properties:
+        CFBundleDisplayName: NFSU2Mod
+        UILaunchScreen: {}
+        UIRequiresFullScreen: true
+        UIStatusBarHidden: true
+        UISupportedInterfaceOrientations:
+          - UIInterfaceOrientationLandscapeLeft
+          - UIInterfaceOrientationLandscapeRight
     settings:
       base:
         CODE_SIGNING_ALLOWED: "NO"
