@@ -1,0 +1,18 @@
+name: NFSU2Mod
+options:
+  bundleIdPrefix: com.local
+targets:
+  NFSU2Mod:
+    type: application
+    platform: iOS
+    deploymentTarget: "17.0"
+    sources:
+      - ContentView.swift
+    info:
+      path: Info.plist
+    settings:
+      base:
+        CODE_SIGNING_ALLOWED: "NO"
+        CODE_SIGN_IDENTITY: ""
+        CODE_SIGNING_REQUIRED: "NO"
+        PRODUCT_BUNDLE_IDENTIFIER: com.local.nfsu2mod
